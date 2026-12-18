@@ -1,0 +1,49 @@
+{
+  "appointments": [
+    {
+      "code": "P-101",
+      "time": "09:30",
+      "travel_min": 35,
+      "prep_min": 20,
+      "mobility": "wheelchair",
+      "companion": true,
+      "zone": "North"
+    },
+    {
+      "code": "P-102",
+      "time": "10:00",
+      "travel_min": 25,
+      "prep_min": 15,
+      "mobility": "walk",
+      "companion": false,
+      "zone": "Central"
+    },
+    {
+      "code": "P-103",
+      "time": "08:45",
+      "travel_min": 50,
+      "prep_min": 30,
+      "mobility": "stretcher",
+      "companion": true,
+      "zone": "South"
+    },
+    {
+      "code": "P-104",
+      "time": "11:15",
+      "travel_min": 40,
+      "prep_min": 20,
+      "mobility": "wheelchair",
+      "companion": false,
+      "zone": "East"
+    },
+    {
+      "code": "P-105",
+      "time": "09:45",
+      "travel_min": 30,
+      "prep_min": 15,
+      "mobility": "walk",
+      "companion": true,
+      "zone": "Central"
+    }
+  ]
+}
